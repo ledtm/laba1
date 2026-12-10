@@ -1,5 +1,5 @@
 Початковий стан у всіх перевірках: `status = new`, `technician_id = None`, майстер `id = 7`.
-
+## Критерії приймання
 | AC | Вхід | Очікуваний результат | Фактичний результат | Статус |
 |---|---|---|---|---|
 | AC-01 | active=true, prep=10, travel=20, deadline=30 | (True, None); technician_id=7, status=in_progress | (True, None); technician_id=7, status=in_progress | PASS |
